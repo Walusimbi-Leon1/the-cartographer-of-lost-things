@@ -1,0 +1,23 @@
+{
+  "title": "The Cartographer of Lost Things",
+  "subtitle": "Every map hides a memory",
+  "genre": "Magical realism (contemporary folktale)",
+  "author": "Walusimbi Leon (SGSS)",
+  "description": "In a city where forgotten objects wash up on the tide each morning, a mapmaker discovers that the streets she draws rearrange themselves overnight. As she charts the shifting lanes and alleys, she begins to find objects that belong to people who haven't existed yet—and one map leads her to a house that remembers every lost thing ever loved. Her quest to return these future memories to their rightful owners forces her to confront her own buried history and the moment she chose to forget. A story about how we heal by honoring what we've lost, and how the places we inhabit are shaped by the traces we leave behind.",
+  "style": "Lyrical third-person, present tense, with sensory detail and a porous boundary between the ordinary and the miraculous. The prose breathes slowly, with an undercurrent of grief and tentative hope.",
+  "characters": "The Cartographer (a woman in her late 30s, meticulous and guarded, who has erased a pivotal memory), The Tide-Gleaner (an elderly man who collects the washed-up objects and speaks in riddles), The Unwritten Child (a girl who appears in the cartographer's maps before she is born), The Archivist (a silent keeper of the house of lost things, who offers a choice).",
+  "setting": "A coastal port city with narrow streets, salt-stained buildings, and a harbor where the tide brings both refuse and relics. The setting is timeless, existing somewhere between seasons and between the real and the imagined.",
+  "notes": "Build an atmosphere of quiet wonder and gentle melancholy—like a rain-washed morning. The emotional arc should move from avoidance to acceptance, culminating in a reconciliation with the past. Weave in themes of memory, impermanence, and the redemptive power of honoring what we cannot hold. The magic should feel as natural as weather, never explained or questioned.",
+  "chapterTitle": "Chapter",
+  "mdFiles": [
+    "book.md"
+  ],
+  "htmlFiles": [
+    "book.html"
+  ],
+  "indexInject": null,
+  "mdHeadingLevel": 2,
+  "targetWords": 2000,
+  "apiTimeoutMs": 600000,
+  "maxTokens": 16384
+}
